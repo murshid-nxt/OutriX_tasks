@@ -1,0 +1,24 @@
+{
+  "company": {
+    "name": "Acme Solutions",
+    "address": [
+      "123 Tech Park",
+      "Cityname, State 560001",
+      "Phone: +91-9876543210"
+    ],
+    "logo": "https://tse3.mm.bing.net/th/id/OIP.4OPGmvZ6cQAvjsX0Yx-2lAHaGP?pid=Api&P=0&h=180"
+  },
+  "layout": {
+    "page_title": "INVOICE",
+    "columns": [
+      { "name": "Item", "width": 90, "align": "L" },
+      { "name": "Qty", "width": 25, "align": "C" },
+      { "name": "Unit Price", "width": 35, "align": "R" },
+      { "name": "Line Total", "width": 35, "align": "R" }
+    ],
+    "currency": "$",
+    "footer_note": "Thank you for your business! Payment due within 30 days.",
+    "filename_pattern": "Invoice_{invoice_no}_{date}.pdf"
+  }
+}
+
